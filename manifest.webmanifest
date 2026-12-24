@@ -1,0 +1,18 @@
+{
+  "name": "METACOGNITION",
+  "short_name": "METACOGNITION",
+  "lang": "ko",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#202723",
+  "theme_color": "#202723",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
